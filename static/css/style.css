@@ -962,7 +962,7 @@ button.tbit:hover { background: var(--mark); }
 .crib-line.is-bad { border-left: 4px solid var(--rule-strong); color: var(--ink-soft); }
 
 .bias-chart { margin-bottom: 10px; overflow-x: auto; }
-.bias-svg { display: block; width: 100%; min-width: 520px; height: auto; }
+.bias-svg { display: block; width: 100%; height: auto; }
 .bias-svg .bar { fill: var(--rule-strong); }
 .bias-svg .bar-zero { fill: var(--rust); }
 .bias-svg .axis { stroke: var(--ink); stroke-width: 1.5; }
